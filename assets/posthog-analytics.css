@@ -1,0 +1,35 @@
+.glaire-analytics-panel {
+  position: fixed;
+  z-index: 9998;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  left: 12px;
+  right: 12px;
+  max-width: 430px;
+  padding: 16px;
+  border: 1px solid #536571;
+  border-radius: 14px;
+  color: #f2f6f8;
+  background: #101a22;
+  box-shadow: 0 6px 24px #0006;
+  font: 15px/1.45 system-ui, sans-serif;
+}
+.glaire-analytics-panel p { margin: 0 0 12px; }
+.glaire-analytics-panel button, .glaire-analytics-settings {
+  font: inherit;
+  cursor: pointer;
+  color: #f2f6f8;
+  background: #253540;
+  border: 1px solid #718795;
+  border-radius: 8px;
+}
+.glaire-analytics-panel button { padding: 8px 12px; margin: 0 8px 0 0; }
+.glaire-analytics-settings {
+  display: block;
+  margin: 12px auto;
+  padding: 6px 10px;
+  font: 13px/1.4 system-ui, sans-serif;
+}
+.glaire-analytics-panel button:focus-visible, .glaire-analytics-settings:focus-visible {
+  outline: 2px solid #b5e7ff;
+  outline-offset: 3px;
+}
