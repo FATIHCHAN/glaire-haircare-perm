@@ -21,6 +21,10 @@ def main():
                ".nojekyll", "robots.txt", "sitemap.xml", "site.webmanifest", "browserconfig.xml"]
     entries += [str(p.relative_to(ROOT)) for p in (ROOT / "assets").rglob("*")
                 if p.is_file() and not p.name.startswith(".")]
+    # Публичные обработчики существующей аналитики. Приватная конфигурация
+    # хранится вне public_html и в поставку не включается.
+    entries += [name for name in ("analytics/collect.php", "analytics/lib.php", "analytics/project.php")
+                if (ROOT / name).is_file()]
     entries += [p.name for p in ROOT.glob("yandex_*.html")]
     entries += [f'{p["slug"]}/index.html' for p in services]
     entries += [f"{slug}/index.html" for slug in ("glaire", "halloween", "halloween-bonus", "halloween-surprise")]
